@@ -1,0 +1,25 @@
+[
+  {
+    "orderId": "GB-92924",
+    "customerName": "টেস্ট কাস্টমার",
+    "customerPhone": "01711223344",
+    "customerAddress": "হাউস #১০, রোড #৫, ধানমন্ডি, ঢাকা",
+    "deliveryArea": "inside_dhaka",
+    "deliveryCharge": 70,
+    "items": [
+      {
+        "id": "gb-001",
+        "name": "সুন্দরবনের প্রাকৃতিক চাকের মধু",
+        "price": 950,
+        "quantity": 1,
+        "unit": "১ কেজি"
+      }
+    ],
+    "subtotal": 950,
+    "totalAmount": 1020,
+    "paymentMethod": "Cash on Delivery (ক্যাশ অন ডেলিভারি)",
+    "orderNotes": "",
+    "status": "Pending",
+    "createdAt": "2026-11-20T06:34:00.292Z"
+  }
+]
